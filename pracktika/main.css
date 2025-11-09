@@ -1,0 +1,425 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+}
+
+.conteiner {
+    max-width: 1180px;
+    margin: auto;
+}
+
+header {
+    background-color: #00955b;
+    color: white;
+    max-width: 100%;
+}
+
+.nav__left {
+    font-size: 20px;
+    display: flex;
+    gap: 8px;
+}
+
+.nav__center ul li a {
+    color: rgb(255, 255, 255);
+}
+
+.nav__center i {
+    display: none;
+}
+
+.nav__center ul {
+    display: flex;
+    gap: 20px;
+}
+
+.nav__btn {
+    color: #FFFFFF;
+    border: none;
+    background-color: #00955b;
+    padding: 8px 37px;
+    transition: 1s;
+}
+
+.nav__left__center__right {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 38px;
+}
+
+.nav__btn:hover {
+    transition: 1s;
+    color: #00955b;
+    background-color: #FFFFFF;
+}
+
+.header__left__right {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__right {
+    width: 534px;
+}
+
+.header__left h1 {
+    font-size: 52px;
+}
+
+.header__left p {
+    font-size: 18px;
+    padding-top: 18px;
+    padding-bottom: 38px;
+}
+
+.header__btn {
+    background-color: #00955b;
+    color: white;
+    padding: 23px 41px;
+    border: none;
+    transition: 1s;
+}
+
+.header__btn:hover {
+    transition: 1s;
+    color: #00955b;
+    background-color: #FFFFFF;
+}
+
+.header__btn__i {
+    display: flex;
+    align-items: center;
+}
+
+i {
+    font-size: 44px;
+}
+
+.section__h2 {
+    font-size: 48px;
+    color: #00955b;
+    text-align: center;
+    margin-top: 109px;
+    margin-bottom: 13px;
+}
+
+.section__p {
+    text-align: center;
+}
+
+.img__form {
+    width: 70px;
+    height: 70px;
+    background-color: #00955b;
+    border-radius: 50%;
+    text-align: center;
+    margin: auto;
+    margin-top: 59px;
+    margin-bottom: 13px;
+}
+
+.section__box {
+    outline: #FFFFFF solid 1px;
+    background-color: white;
+    width: 380px;
+    height: 313px;
+    text-align: center;
+    transition: 1s;
+}
+
+.section__box:hover {
+    transition: 1s;
+    background-color: #00955b;
+    color: #FFFFFF;
+    border-radius: 8px;
+}
+
+
+.section__big__box {
+    display: flex;
+    justify-content: space-between;
+}
+
+.section__card__h2 {
+    color: #00955b;
+    font-size: 48px;
+    text-align: center;
+    margin-top: 104px;
+}
+
+.section__characteristic i {
+    display: flex;
+    font-size: 24px;
+    gap: 7px;
+    align-items: center;
+}
+
+.section__card__characteristic {
+    display: flex;
+    justify-content: space-between;
+}
+
+.section__card {
+    outline: 1px solid #FFFFFF;
+    background-color: #FFFFFF;
+    width: 363px;
+    height: 469px;
+    padding: 6px 6px;
+    border-radius: 5px;
+    transition: 1s;
+}
+
+.section__card__p {
+    color: red;
+}
+
+.section__card__big {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.section__card:hover {
+    transition: 1s;
+    color: #FFFFFF;
+    background-color: #00955b;
+
+    .section__card__p {
+        display: none;
+    }
+
+    .section__card__pp {
+        display: flex;
+        color: #FF7A00;
+    }
+
+    .section__card__characteristic {
+        color: black;
+    }
+}
+
+.section__card__pp {
+    display: none;
+}
+
+.section__contact {
+    background-image: url(./Mask\ Group\ \(1\).png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.section__img {
+    background-color: rgba(0, 0, 0, 0.479);
+    padding: 148px 0;
+}
+
+.contact__info {
+    display: flex;
+    gap: 18px;
+}
+
+.contact__left {
+    color: white;
+}
+
+.contact__left h3 {
+    font-size: 40px;
+    width: 480px;
+    margin-bottom: 19px;
+}
+
+.contact {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 14px;
+}
+
+.contact__soctial {
+    display: flex;
+    gap: 18px;
+    margin-top: 12px;
+}
+
+.contact__card {
+    background-color: white;
+    max-width: 580px;
+    padding: 52px 47px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.contact__card input {
+    display: block;
+    margin: 20px auto;
+    background-color: #c4c4c4;
+    border: none;
+    padding: 28px 0 28px 35px;
+    width: 100%;
+}
+
+.p {
+    margin-top: 20px;
+}
+
+.contact__card input:focus {
+    outline: none;
+}
+
+.contact__card__btn {
+    background-color: #00955b;
+    color: white;
+    border: none;
+    padding: 20px 210px;
+    font-size: 24px;
+}
+
+.contact__card input::placeholder {
+    color: #717171;
+}
+
+.contact__wrrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.contact__card h4 {
+    color: #00955b;
+    font-size: 40px;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    max-width: 100%;
+}
+
+.footer__left {
+    display: flex;
+    gap: 8px;
+}
+
+.footer__center {
+    font-size: 14px;
+    text-align: center;
+    padding-bottom: 65px;
+}
+
+.footer__right ul li a {
+    color: white;
+}
+
+.footer__right ul {
+    display: flex;
+    gap: 20px;
+}
+
+.footer__left__right {
+    justify-content: space-between;
+    display: flex;
+    padding: 105px 93px;
+}
+.footer__right i{
+    display: none;
+}
+
+
+
+/* media table*/
+
+@media (max-width: 1070px) {
+
+    .header__right img {
+        display: none;
+    }
+
+    .nav__btn {
+        display: none;
+    }
+
+    header {
+        padding: 10px 20px;
+    }
+
+    .header__left__right {
+        padding-top: 40px;
+    }
+
+    .section__big__box {
+        flex-direction: column;
+        display: flex;
+        align-items: center;
+    }
+
+    .section__box {
+        margin: 10px 0px;
+    }
+
+    .section__card__big {
+        margin: 20px 20px;
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .contact__wrrap {
+        display: flex;
+        justify-content: center;
+
+        flex-wrap: wrap;
+    }
+
+    .contact__left {
+        margin-top: 30px;
+    }
+
+    .contact__right {
+        margin-top: 30px;
+    }
+}
+
+
+/* media phone */
+
+@media (max-width: 630px) {
+    .nav__center ul li a {
+        display: none;
+    }
+
+    .nav__center i {
+        display: flex; 
+    }
+
+    .nav__left__center__right {
+        display: flex;
+    }
+
+    header {
+        padding: 10px 20px;
+    }
+
+    .footer__right ul li a{
+        display: none;
+    }
+    .footer__right i{
+        display: flex;
+    }
+
+
+
+
+
+
+
+
+
+
+}
